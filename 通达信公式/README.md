@@ -6,6 +6,10 @@ updated:202611
 
 https://blog.stockso.com/blog/tdx-part4/
 
+## 说明
+
+公式为通达信系统的缺省公式，各种通达信客户端的公式管理器中都可以看到。
+
 ## 技术指标公式
 ~~~
 0	MA	均线	1
